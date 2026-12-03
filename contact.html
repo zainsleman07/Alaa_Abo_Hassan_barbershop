@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Sharp Edge Barbershop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/logo.png.jpeg" alt="Sharp Edge barber pole logo" width="36" height="36"><span>Alaa Abo Hassan Men's Barbershop</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav><ul class="nav-list" id="navList"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" class="active">Contact</a></li></ul></nav>
+</header>
+<div class="pole-bar" aria-hidden="true"></div>
+<main>
+<section class="section two-col">
+  <div>
+    <h1>Book your appointment</h1>
+    <form id="contactForm" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+      <span class="error" id="nameErr"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+      <span class="error" id="emailErr"></span>
+
+      <label for="service">Service</label>
+      <select id="service" name="service">
+        <option value="">Choose a service</option>
+        <option>Classic haircut</option><option>Fade cut</option>
+        <option>Beard trim</option><option>Hot towel shave</option>
+        <option>Haircut + beard combo</option>
+      </select>
+      <span class="error" id="serviceErr"></span>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Preferred day and time"></textarea>
+      <span class="error" id="messageErr"></span>
+
+      <button type="submit" class="btn">Send request</button>
+    </form>
+  </div>
+  <div>
+    <h2>Visit us</h2>
+    <p>Al Mashro3 6, TARTOUS SYRIA<br>Phone: +963 932 064 150<br></p>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d818.098201387911!2d35.89725561250954!3d34.89659071504581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15217d0029a342fd%3A0xa375065070eab162!2z2LXYp9mE2YjZhiDYudmE2KfYoSDZhNmE2K3ZhNin2YLYqSDYp9mE2LHYrNin2YTZitip!5e0!3m2!1sen!2sae!4v1796266415190!5m2!1sen!2sae" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h3> Barbershop</h3><p>Classic cuts and clean shaves since 2005.</p></div>
+    <div><h3>Opening hours</h3><p>Tues-Sun: 9:00- 00:00<br>Mon: Closed</p></div>
+    <div><h3>Find us</h3><p>AL mashro3 6, Tartus<br>Phone: +963 932 064 150</p></div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

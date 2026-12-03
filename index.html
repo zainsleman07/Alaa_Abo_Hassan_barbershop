@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Sharp Edge Barbershop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/logo.png.jpeg" alt="Sharp Edge barber pole logo" width="36" height="36"><span>Alaa Abo Hassan Men's Barbershop</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav><ul class="nav-list" id="navList"><li><a href="index.html" class="active">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</header>
+<div class="pole-bar" aria-hidden="true"></div>
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Look sharp. Leave sharper.</h1>
+    <p>Fades, beard trims and hot towel shaves from barbers who take their time.</p>
+    <a class="btn" href="contact.html">Book a chair</a>
+    <a class="btn btn-ghost" href="services.html">See prices</a>
+  </div>
+  <img src="images/our-shope.png.jpeg" alt="Barbershop interior with barber chairs" class="hero-img">
+</section>
+
+<section class="section">
+  <h2>Our work</h2>
+  <div class="carousel" id="carousel">
+    <div class="slide active"><img src="images/FadeCut.png" alt="Fresh fade haircut"></div>
+    <div class="slide"><img src="images/beard-tirm.png" alt="Neatly trimmed beard"><p>Beard Trim</p></div>
+    <div class="slide"><img src="images/hot-towel-shave.png" alt="Hot towel shave"><p>Hot Towel Shave</p></div>
+    <button class="car-btn prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
+    <button class="car-btn next" id="nextBtn" aria-label="Next slide">&#10095;</button>
+  </div>
+</section>
+
+<section class="section alt">
+  <h2>Why men choose us</h2>
+  <div class="cards">
+    <article class="card"><h3>Experienced barbers</h3><p>Every barber has 5+ years behind the chair.</p></article>
+    <article class="card"><h3>No rush</h3><p>Appointments are booked so nobody is hurried.</p></article>
+    <article class="card"><h3>Clean tools</h3><p>All tools are sterilised between clients.</p></article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h3> Barbershop</h3><p>Classic cuts and clean shaves since 2005.</p></div>
+    <div><h3>Opening hours</h3><p>Tues-Sun: 9:00- 00:00<br>Mon: Closed</p></div>
+    <div><h3>Find us</h3><p>AL mashro3 6, Tartus<br>Phone: +963 932 064 150</p></div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
